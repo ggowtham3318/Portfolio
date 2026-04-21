@@ -1,0 +1,252 @@
+/* Projects Section Styles */
+.section-padding {
+  padding: 80px 0;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--bs-primary) 0%, var(--bs-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: bold;
+}
+
+.project-card {
+  background: var(--card-bg);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+body.dark-theme .project-card {
+  background: var(--card-bg);
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.15), 0 4px 10px rgba(236, 72, 153, 0.1);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .project-card:hover {
+  box-shadow: 0 15px 35px rgba(139, 92, 246, 0.25), 0 8px 20px rgba(236, 72, 153, 0.2);
+  transform: translateY(-5px) scale(1.02);
+}
+
+/* Enhanced description font and color in dark theme */
+body.dark-theme .card-text {
+  color: #e2e8f0 !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+/* Font Style Options for Project Cards */
+
+/* Option 1: Modern Sans-serif */
+.font-modern {
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.font-modern .card-title {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Option 2: Elegant Serif */
+.font-elegant {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.font-elegant .card-title {
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* Option 3: Tech/Monospace */
+.font-tech {
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+.font-tech .card-title {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Option 4: Minimal Clean */
+.font-minimal {
+  font-family: 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+}
+
+.font-minimal .card-title {
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+/* Option 5: Bold Impact */
+.font-bold {
+  font-family: 'Montserrat', 'Arial Black', sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.font-bold .card-title {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Option 6: Classic Professional */
+.font-classic {
+  font-family: 'Roboto', 'Open Sans', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.font-classic .card-title {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* Option 7: Creative Arts */
+.font-creative {
+  font-family: 'Poppins', 'Arial', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.font-creative .card-title {
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* Option 8: Academic Style */
+.font-academic {
+  font-family: 'Crimson Text', 'Georgia', serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  font-size: 1.05rem;
+}
+
+.font-academic .card-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Dark theme adjustments for each font style */
+body.dark-theme .font-modern .card-text {
+  color: #e2e8f0 !important;
+}
+
+body.dark-theme .font-elegant .card-text {
+  color: #f1f5f9 !important;
+}
+
+body.dark-theme .font-tech .card-text {
+  color: #cbd5e1 !important;
+}
+
+body.dark-theme .font-minimal .card-text {
+  color: #e2e8f0 !important;
+}
+
+body.dark-theme .font-bold .card-text {
+  color: #f8fafc !important;
+}
+
+body.dark-theme .font-classic .card-text {
+  color: #e2e8f0 !important;
+}
+
+body.dark-theme .font-creative .card-text {
+  color: #f1f5f9 !important;
+}
+
+body.dark-theme .font-academic .card-text {
+  color: #e2e8f0 !important;
+}
+
+/* Unified Project Card Styles */
+.project-card {
+  background: var(--card-bg);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .project-card {
+  background: var(--card-bg);
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.15), 0 4px 10px rgba(236, 72, 153, 0.1);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .project-card:hover {
+  box-shadow: 0 15px 35px rgba(139, 92, 246, 0.25), 0 8px 20px rgba(236, 72, 153, 0.2);
+  transform: translateY(-5px) scale(1.02);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.project-card .card-img-top {
+  height: 200px;
+  background: linear-gradient(135deg, var(--bs-primary) 0%, var(--bs-secondary) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.05);
+}
+
+body.dark-theme .project-card .card-img-top {
+  background: linear-gradient(135deg, var(--accent-purple) 0%, var(--accent-pink) 100%);
+}
+
+.project-card .card-img-top {
+  color: white;
+  font-size: 2rem;
+}
+
+.tech-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--bs-primary);
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  margin: 0.25rem;
+}
+
+.hover-lift {
+  transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}

@@ -1,0 +1,25 @@
+/* Footer Styles */
+.footer {
+  background: var(--bs-dark);
+  color: #6c757d;
+  padding: 3rem 0;
+  transition: all 0.3s ease;
+}
+
+body.dark-theme .footer {
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+  color: #94a3b8;
+  border-top: 1px solid var(--border-color);
+}
+
+.social-link {
+  color: #6c757d;
+  font-size: 1.5rem;
+  margin: 0 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  color: white;
+  transform: translateY(-3px) rotate(5deg);
+}
